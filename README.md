@@ -57,7 +57,7 @@ Hareket mantığı, doğruluk ve animasyon akıcılığı için optimize edilmi�
 
 1.  **Depoyu (Repository) Klonlayın**:
     ```bash
-    git clone https://github.com/kullaniciadiniz/Game_2048.git
+    git clone https://github.com/CanSagnak/2048.git
     ```
 2.  **Xcode'da Açın**:
     `Game_2048.xcodeproj` dosyasına çift tıklayın.
@@ -73,6 +73,3 @@ Hareket mantığı, doğruluk ve animasyon akıcılığı için optimize edilmi�
 ## 👨‍💻 Yazar
 
 **Can Sagnak** tarafından geliştirilmiştir.
-
----
-*Sevgi ve Swift ile yapılmıştır.*
